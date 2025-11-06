@@ -106,7 +106,7 @@ The next logical step is to interpret this sequence as a binary string. We repla
 ![Quack image](ciphertext_identifier.png)
 
 
-This binary string is the key. The challenge name, "I Don't Like Binaries," and the transformed data suggest this is a **BinaryFuck** program—a variant of Brainfuck that uses binary input.
+This binary string is the key. The challenge name, "Fuck Da Binary" and the transformed data suggest this is a **BinaryFuck** program—a variant of Brainfuck that uses binary input.
 
 We decode the binary string using a BinaryFuck interpreter.
 ![Quack image](decoded.png)
